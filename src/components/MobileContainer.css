@@ -9,8 +9,9 @@
 
 .mobile-screen {
   position: relative;
-  width: 390px;
-  height: 844px;
+  height: 90vh;
+  max-height: 844px;
+  aspect-ratio: 9 / 19.5;
   background-color: var(--app-bg);
   border-radius: 36px;
   box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
@@ -68,6 +69,7 @@
     height: 100vh;
     border-radius: 0;
     border: none;
+    aspect-ratio: auto; /* Reset aspect ratio for full-screen mobile */
   }
   .mobile-status-bar {
     padding: 14px 20px 6px;
