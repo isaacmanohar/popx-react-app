@@ -3,8 +3,8 @@
 A pixel-perfect, responsive React JS application based on the Adobe XD mobile application designs. The interface is framed as a mobile viewport centered on desktop viewports and expands to fullscreen on mobile devices. It includes dynamic state preservation between pages using React Context.
 
 ## 🚀 Live Demo & Repository
-- **GitHub Repository**: `[INSERT_YOUR_GITHUB_REPO_URL_HERE]`
-- **Live Deployment**: `[INSERT_YOUR_DEPLOYED_URL_HERE]`
+- **GitHub Repository**: [github.com/isaacmanohar/popx-react-app](https://github.com/isaacmanohar/popx-react-app)
+- **Live Deployment**: `Pending Deployment`
 
 ---
 
